@@ -1,29 +1,13 @@
+
 const menuBtn = document.getElementById("menuBtn");
-const menu = document.getElementById("menu");
+const nav = document.getElementById("nav");
 
-// Membuka dan menutup menu
-menuBtn.addEventListener("click", function() {
-
-    menu.classList.toggle("active");
-
-    if (menu.classList.contains("active")) {
-        menuBtn.textContent = "✕";
-    } else {
-        menuBtn.textContent = "☰";
-    }
-
+menuBtn.addEventListener("click", function () {
+  nav.classList.toggle("active");
 });
 
-// Menutup menu setelah diklik
-const menuLinks = document.querySelectorAll("#menu a");
-
-menuLinks.forEach(function(link) {
-
-    link.addEventListener("click", function() {
-
-        menu.classList.remove("active");
-        menuBtn.textContent = "☰";
-
-    });
-
+document.querySelectorAll("#nav a").forEach(function (link) {
+  link.addEventListener("click", function () {
+    nav.classList.remove("active");
+  });
 });
